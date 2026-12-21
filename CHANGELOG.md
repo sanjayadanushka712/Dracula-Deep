@@ -3,6 +3,18 @@
 All notable changes to Dracula Deep are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.2] - 2026-12-21
+
+### Fixed
+
+- Made HTML/JSX/TSX tag scopes explicit (including TSX/JSX/component tag
+  scopes) and brightened tag coloring slightly so tags like `div` and React
+  components are clearly visible.
+- Separated class/ID selector and markup class-attribute colors from normal
+  attributes/strings to improve Tailwind and CSS class name readability.
+- Added semantic token colors for common tokens (properties, params, types,
+  functions/methods) to keep coloring consistent with semantic highlighting.
+
 ## [1.1.1] - 2026-10-06
 
 ### Fixed
