@@ -2,6 +2,18 @@
   "name": "Dracula Deep",
   "type": "dark",
   "semanticHighlighting": true,
+  "semanticTokenColors": {
+    "property": "#8FA8C4",
+    "property.declaration": "#8FA8C4",
+    "parameter": "#9FB0C0",
+    "variable.readonly": "#C0CAD4",
+    "type": "#B2AE7C",
+    "class": "#B2AE7C",
+    "interface": "#B2AE7C",
+    "enum": "#B2AE7C",
+    "function": "#B99A6E",
+    "method": "#C9A87C"
+  },
   "colors": {
     "activityBar.activeBorder": "#B99A6E",
     "activityBar.background": "#101010",
@@ -166,6 +178,39 @@
       }
     },
     {
+      "name": "Markup/CSS attribute values (class names, Tailwind utilities)",
+      "scope": [
+        "meta.attribute string",
+        "meta.attribute string.quoted",
+        "meta.attribute string.quoted.single",
+        "meta.attribute string.quoted.double",
+        "meta.tag.attributes string",
+        "meta.tag.attributes string.quoted",
+        "meta.tag.attributes string.quoted.single",
+        "meta.tag.attributes string.quoted.double",
+        "meta.tag.attributes.tsx string",
+        "meta.tag.attributes.tsx string.quoted.single",
+        "meta.tag.attributes.tsx string.quoted.double",
+        "meta.tag.attributes.jsx string",
+        "meta.tag.attributes.jsx string.quoted.single",
+        "meta.tag.attributes.jsx string.quoted.double",
+        "meta.jsx.attributes string",
+        "meta.jsx.attributes string.quoted",
+        "meta.jsx.attributes string.quoted.single",
+        "meta.jsx.attributes string.quoted.double",
+        "meta.tag string.quoted",
+        "meta.tag.tsx string.quoted",
+        "meta.tag.jsx string.quoted",
+        "meta.attribute-selector.scss string",
+        "string.unquoted.attribute-value",
+        "string.quoted.double.html",
+        "string.quoted.single.html"
+      ],
+      "settings": {
+        "foreground": "#9AB8A2"
+      }
+    },
+    {
       "scope": [
         "constant.numeric",
         "constant.language",
@@ -217,13 +262,37 @@
       }
     },
     {
+      "name": "HTML/JSX/TSX tags",
       "scope": [
         "entity.name.tag",
-        "meta.tag",
-        "entity.name.tag.html"
+        "entity.name.tag.html",
+        "entity.name.tag.xml",
+        "entity.name.tag.jsx",
+        "entity.name.tag.tsx",
+        "support.class.component",
+        "support.class.component.jsx",
+        "support.class.component.tsx",
+        "support.class.component.html",
+        "meta.tag.sgml.doctype.html",
+        "meta.tag.tsx entity.name.tag",
+        "meta.tag.jsx entity.name.tag",
+        "meta.tag.js entity.name.tag"
       ],
       "settings": {
-        "foreground": "#C08FA8"
+        "foreground": "#D8AFC2"
+      }
+    },
+    {
+      "name": "Tag punctuation",
+      "scope": [
+        "punctuation.definition.tag",
+        "punctuation.definition.tag.begin",
+        "punctuation.definition.tag.end",
+        "punctuation.definition.tag.html",
+        "punctuation.definition.tag.xml"
+      ],
+      "settings": {
+        "foreground": "#8A98A6"
       }
     },
     {
@@ -275,12 +344,25 @@
     },
     {
       "scope": [
-        "entity.other.attribute-name",
-        "entity.other.attribute-name.class",
-        "entity.other.attribute-name.id"
+        "entity.other.attribute-name"
       ],
       "settings": {
-        "foreground": "#6FA5B0"
+        "foreground": "#8FA8C4"
+      }
+    },
+    {
+      "name": "Class and ID selectors/attributes (CSS, Tailwind, markup)",
+      "scope": [
+        "entity.other.attribute-name.class",
+        "entity.other.attribute-name.class.css",
+        "entity.other.attribute-name.id",
+        "entity.other.attribute-name.id.css",
+        "entity.other.attribute-name.class.tailwind",
+        "meta.attribute.class.html entity.other.attribute-name.html",
+        "meta.attribute.id.html entity.other.attribute-name.html"
+      ],
+      "settings": {
+        "foreground": "#C7A97A"
       }
     },
     {
